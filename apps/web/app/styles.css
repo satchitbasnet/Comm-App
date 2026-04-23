@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #0b0f19;
+  color: #ecf1ff;
+}
+
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+.card {
+  background: #161b29;
+  border: 1px solid #2c3650;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #33415f;
+  padding: 0.6rem;
+  background: #0f1522;
+  color: #ecf1ff;
+  margin-top: 0.5rem;
+}
+
+button {
+  cursor: pointer;
+  background: #2f72ff;
+  border: 0;
+}

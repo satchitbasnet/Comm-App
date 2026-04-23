@@ -1,0 +1,12 @@
+node_modules
+dist
+.next
+.expo
+.expo-shared
+*.log
+.env
+.DS_Store
+coverage
+apps/mobile/.env
+apps/web/.env
+apps/api/.env

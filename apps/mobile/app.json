@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Comm",
+    "slug": "comm",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}

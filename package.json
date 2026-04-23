@@ -1,0 +1,19 @@
+{
+  "name": "comm-app",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w @comm-app/api",
+    "dev:web": "npm run dev -w @comm-app/web",
+    "dev:mobile": "npm run dev -w @comm-app/mobile",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
